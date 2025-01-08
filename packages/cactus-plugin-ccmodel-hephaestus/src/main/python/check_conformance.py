@@ -11,6 +11,8 @@ import json
 from pm4py.objects.petri_net.obj import PetriNet, Marking
 from pm4py.objects.petri_net.utils import petri_utils
 
+import utils.transport
+import utils.session
 ##################################################################
 
 def import_csv_original(file_path):
